@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --foreground-rgb: 58, 42, 26;
-  --background-start-rgb: 245, 240, 232;
-  --background-end-rgb: 245, 240, 232;
+  --foreground-rgb: 30, 27, 75;
+  --background-start-rgb: 240, 242, 248;
+  --background-end-rgb: 240, 242, 248;
 }
 
 body {
